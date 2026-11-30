@@ -1483,6 +1483,9 @@ value.CLOUD_ROUNDNESS.0.125=Сбалансированные
 value.CLOUD_ROUNDNESS.0.2=Круглые
 option.CLOUD_ROUNDNESS.comment=Форма облаков. §e[*]§r Низкие значения увеличивают шум.
 
+option.REIMAGINED_CLOUDS_OUTLINE=Обводка облаков
+option.REIMAGINED_CLOUDS_OUTLINE.comment=Включает обводку переосмысленных облаков.
+value.REIMAGINED_CLOUDS_OUTLINE.0=ВЫКЛ.
 
 option.CLOUD_SHADOW_ROUNDNESS=Закруглённость теней
 value.CLOUD_SHADOW_ROUNDNESS.0.15=Очень угловатые
@@ -2043,6 +2046,7 @@ value.tonemap.filmic=Кинематографичное
 value.tonemap.GTTonemap=Gran Turismo
 value.tonemap.uchimura=Uchimura
 value.tonemap.agxTonemap=AgX
+value.tonemap.doSimpleTonemap=Простой
 
 option.TONEMAP_COMPARISON=Сравнение тональных карт
 option.TONEMAP_COMPARISON.comment=Сравнивает разные методы тонального отображения.
@@ -2062,6 +2066,7 @@ value.tonemap_left.filmic=Кинематографичное
 value.tonemap_left.GTTonemap=Gran Turismo
 value.tonemap_left.uchimura=Uchimura
 value.tonemap_left.agxTonemap=AgX
+value.tonemap_left.doSimpleTonemap=Простой
 
 option.tonemap_right=Тональная карта справа
 option.tonemap_right.comment=Выбор тонального отображения для правой части.
@@ -2078,6 +2083,7 @@ value.tonemap_right.filmic=Кинематографичное
 value.tonemap_right.GTTonemap=Gran Turismo
 value.tonemap_right.uchimura=Uchimura
 value.tonemap_right.agxTonemap=AgX
+value.tonemap_right.doSimpleTonemap=Простой
 
 option.ACES_EXPOSURE=Экспозиция
 option.ACES_EXPOSURE.comment=Регулирует общую яркость изображения.
