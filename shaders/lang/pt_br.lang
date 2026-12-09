@@ -145,7 +145,7 @@ screen.WORLD_BLUR_SETTINGS=Desfoque do Mundo
 screen.WORLD_BLUR_SETTINGS.comment=Configurações relacionadas a efeitos avançados de desfoque no mundo.
 
 screen.TAA_SETTINGS=Configurações do Filtro Temporal
-screen.TAA_SETTINGS.comment=Configurações para determinar o comportamento do anti-aliasing temporal (TAA).
+screen.TAA_SETTINGS.comment=Configurações para determinar o comportamento do anti-aliasing temporal.
 
 screen.MATERIAL_SETTINGS=Materiais
 screen.MATERIAL_SETTINGS.comment=Configurações relacionadas aos materiais do Minecraft.
@@ -1484,6 +1484,9 @@ value.CLOUD_ROUNDNESS.0.125=Equilibrada
 value.CLOUD_ROUNDNESS.0.2=Arredondada
 option.CLOUD_ROUNDNESS.comment=Altere o quão arredondadas as nuvens aparecem. §e[*]§r Menos arredondamento resulta em mais artefatos de ruído.
 
+option.REIMAGINED_CLOUDS_OUTLINE=Contorno das Nuvens
+option.REIMAGINED_CLOUDS_OUTLINE.comment=Ativa um contorno ao redor das nuvens reimaginadas.
+value.REIMAGINED_CLOUDS_OUTLINE.0=DESLIGADO
 
 option.CLOUD_SHADOW_ROUNDNESS=Arredondamento da Sombra das Nuvens
 value.CLOUD_SHADOW_ROUNDNESS.0.15=Super Quadrada
@@ -2044,6 +2047,7 @@ value.tonemap.filmic=Fílmico
 value.tonemap.GTTonemap=Gran Turismo
 value.tonemap.uchimura=Uchimura
 value.tonemap.agxTonemap=AgX
+value.tonemap.doSimpleTonemap=Simples
 
 option.TONEMAP_COMPARISON=Comparação de Tonemap
 option.TONEMAP_COMPARISON.comment=Opção para comparar tonemaps
@@ -2063,6 +2067,7 @@ value.tonemap_left.filmic=Fílmico
 value.tonemap_left.GTTonemap=Gran Turismo
 value.tonemap_left.uchimura=Uchimura
 value.tonemap_left.agxTonemap=AgX
+value.tonemap_left.doSimpleTonemap=Simples
 
 option.tonemap_right=Tonemap Direito
 option.tonemap_right.comment=Altera qual tonemap é usado.
@@ -2079,6 +2084,7 @@ value.tonemap_right.filmic=Fílmico
 value.tonemap_right.GTTonemap=Gran Turismo
 value.tonemap_right.uchimura=Uchimura
 value.tonemap_right.agxTonemap=IX
+value.tonemap_right.doSimpleTonemap=Simples
 
 option.ACES_EXPOSURE=Exposição
 option.ACES_EXPOSURE.comment=Ajuda a ajustar o brilho geral da imagem.
