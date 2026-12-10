@@ -218,8 +218,14 @@ void main() {
                         float xOffset = dot(nViewPos, moonRight);
                         float yOffset = dot(nViewPos, moonUp);
 
-                        float scale = sqrt(1.0 - pow2(sunSizeFactor1));
-                        vec2 customMoonUV = vec2(xOffset, yOffset) / scale;
+                        #ifdef MC_GL_VENDOR_NVIDIA
+                            const float scale = sqrt(1.0 - pow2(sunSizeFactor1));
+                            const float optimScale = 1.0 / scale;
+                        #else
+                            float optimScale = 14.1509827; // fixes crash on non nvidia gpu's
+                        #endif
+
+                        vec2 customMoonUV = vec2(xOffset, yOffset) * optimScale;
                              customMoonUV = customMoonUV * 0.5 + 0.5;
 
                         vec4 customMoon = vec4(1.0);

@@ -471,7 +471,6 @@ value.NETHER_VIEW_LIMIT.99999.0=Ilimitado §c[-]
 
 option.NETHER_COLOR_MODE=Modo de Cor
 option.NETHER_COLOR_MODE.comment=Define como as cores de ambiente serão tratadas no Nether. Constante: As cores não mudam entre biomas. Baseado em Bioma: As cores mudam dependendo do bioma. Baseado em Bioma (Modificado): Baseado em bioma, mas as cores foram reequilibradas para combinar melhor com o visual padrão do Complementary.
-value.NETHER_COLOR_MODE.3=Baseado em Bioma (Modificado)
 value.NETHER_COLOR_MODE.2=Baseado em Bioma
 value.NETHER_COLOR_MODE.0=Constante
 

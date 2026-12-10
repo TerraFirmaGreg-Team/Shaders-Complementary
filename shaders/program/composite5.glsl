@@ -324,7 +324,7 @@ void main() {
     #endif
 
     #if BLOOM_ENABLED == 1
-        DoBloom(color, texCoord, dither, lViewPos);
+            DoBloom(color, texCoord, dither, lViewPos);
     #endif
 
     #ifdef COLORGRADING

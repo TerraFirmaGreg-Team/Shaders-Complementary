@@ -20,10 +20,10 @@ float GetAuroraVisibility(in float VdotU, float VdotUAmount) {
         visibility -= moonPhase;
     #endif
     #if AURORA_CONDITION == 2 || AURORA_CONDITION == 3
-        visibility *= inSnowy;
+        visibility *= onPole;
     #endif
     #if AURORA_CONDITION == 4
-        visibility = max(visibility * inSnowy, visibility - moonPhase);
+        visibility = max(visibility * onPole, visibility - moonPhase);
     #endif
     #if AURORA_CONDITION == -1 // Always except new moon
         visibility *= clamp01(max(moonPhase, 1) % 4);

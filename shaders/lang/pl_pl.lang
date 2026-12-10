@@ -459,7 +459,6 @@ value.NETHER_VIEW_LIMIT.99999.0=Nieograniczony §c[-]
 
 option.NETHER_COLOR_MODE=Tryb Kolorystyczny
 option.NETHER_COLOR_MODE.comment=Kontroluje sposób wybierania koloru otoczenia w Netherze. Stały: Kolory nie zmieniają się między biomami. Oparty na Biomie: Kolory będą się zmieniać w zależności od biomu. Oparty na Biomie (Zmodyfikowany): Oparty na biomie, ale kolory zostały zrównoważone, aby lepiej pasowały do domyślnego stylu wizualnego Complementarny.
-value.NETHER_COLOR_MODE.3=Oparty na Biomie (Zmodyfikowane)
 value.NETHER_COLOR_MODE.2=Oparty na Biomie
 value.NETHER_COLOR_MODE.0=Stały
 

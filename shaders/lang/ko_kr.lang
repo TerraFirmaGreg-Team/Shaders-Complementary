@@ -466,7 +466,6 @@ value.NETHER_VIEW_LIMIT.99999.0=무제한 §c[-]
 
 option.NETHER_COLOR_MODE=Color Mode (색상 모드)
 option.NETHER_COLOR_MODE.comment=네더에서 분위기 색상이 어떻게 처리될지를 결정합니다. 상시: 색상이 바이옴 간에 변하지 않습니다. 바이옴 기반: 바이옴에 따라 색상이 변경됩니다. 바이옴 기반 (수정됨): 바이옴 기반이지만 색상이 Complementary의 기본 시각 방향에 더 잘 맞도록 재조정되었습니다.
-value.NETHER_COLOR_MODE.3=바이옴 기반 (수정됨)
 value.NETHER_COLOR_MODE.2=바이옴 기반
 value.NETHER_COLOR_MODE.0=상시
 

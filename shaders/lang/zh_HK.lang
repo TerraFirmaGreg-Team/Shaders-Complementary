@@ -464,7 +464,6 @@ value.NETHER_VIEW_LIMIT.99999.0=無限制 §c[-]
 
 option.NETHER_COLOR_MODE=顔色模式
 option.NETHER_COLOR_MODE.comment=決定如何在下界處理環境顔色。. 恆定: 顔色不會在羣系間改變。. 基於羣系: 顔色會根據羣系改變。. 基於羣系 (微調): 基於羣系, 但是會重新平衡羣系顔色以更好的和 Complementary 的視覺風格傾向適配。.
-value.NETHER_COLOR_MODE.3=基於羣系 (微調)
 value.NETHER_COLOR_MODE.2=基於羣系
 value.NETHER_COLOR_MODE.0=恆定
 

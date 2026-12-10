@@ -482,7 +482,6 @@ value.NETHER_VIEW_LIMIT.99999.0=无限制 §c[-]
 
 option.NETHER_COLOR_MODE=颜色模式
 option.NETHER_COLOR_MODE.comment=决定如何在下界处理环境颜色。. 恒定: 颜色不会在群系间改变。. 基于群系: 颜色会根据群系改变。. 基于群系 (微调): 基于群系, 但是会重新平衡群系颜色以更好的和 Complementary 的视觉风格倾向适配。.
-value.NETHER_COLOR_MODE.3=基于群系 (微调)
 value.NETHER_COLOR_MODE.2=基于群系
 value.NETHER_COLOR_MODE.0=恒定
 

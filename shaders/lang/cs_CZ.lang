@@ -483,7 +483,6 @@ value.NETHER_VIEW_LIMIT.99999.0=Bez limitu §c[-]
 
 option.NETHER_COLOR_MODE=Režim barev
 option.NETHER_COLOR_MODE.comment=Určuje, jak se bude zacházet s barvami prostředí v Netheru. Konstantní: Barvy se nebudou měnit mezi biomy. Založen na biomu: Barvy se budou měnit v závislosti na biomu. Založen na biomu (Upraven): Založen na biomu, ale barvy byly pozměněny, aby se lépe hodily k výchozímu vizuálnímu směru Complementary.
-value.NETHER_COLOR_MODE.3=Založen na biomu (Upraven)
 value.NETHER_COLOR_MODE.2=Založen na biomu
 value.NETHER_COLOR_MODE.0=Konstantní
 
