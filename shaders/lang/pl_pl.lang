@@ -193,7 +193,7 @@ screen.WATER_SETTINGS=Woda
 screen.WATER_SETTINGS.comment=Ustawienia dotyczące wody.
 
 screen.WATER_COLOR_SETTINGS=Kolor Powierzchni Wody
-screen.UNDERWATER_COLOR_SETTINGS=Kolor powierzchni wody
+screen.UNDERWATER_COLOR_SETTINGS=Kolor pod wodą
 
 screen.WATER_WAVE_SETTINGS=Normal Mapy Falującej Wody §e[*]§r
 screen.WATER_WAVE_SETTINGS.comment=Ustawienia umożliwiające dostosowanie fal widocznych na wodzie. §e[*]§r Te ustawienia działają tylko wtedy, gdy styl wody jest ustawiony na "Reimagined + Fale" lub "Unbound".
@@ -264,7 +264,7 @@ value.shadowDistance.320.0=§c20 Chunków
 value.shadowDistance.384.0=§4§l24 Chunki
 value.shadowDistance.512.0=§4§l32 Chunki
 value.shadowDistance.768.0=§4§k-§r§4§l§n§o48 Chunków§r§4§k-
-value.shadowDistance.1024.0=§4§k-§r§4§l§n§o64 Chunki§r§4§k-
+value.shadowDistance.1024.0=§4§k-§r§4§l§n§o64 chunki§r§4§k-
 
 option.ENTITY_SHADOW=Cienie bytów
 option.ENTITY_SHADOW.comment=Kontroluje możliwość rzucania cieni przez moby, niektóre bloki i inne byty. „Zwykłe Moby” obejmują takie zwierzęta i potwory, natomiast opcja „Pełne” obejmuje również pewne blokoi, takie jak skrzynie. §c[-]§r Cienie mobów wpływają na wydajność znacznie bardziej niż oczekiwano, w niektórych przypadkach kosztując ponad 50% klatek na sekundę.
@@ -420,7 +420,7 @@ option.CLOUD_ALT2.comment=Określa wysokość, na której pojawi się druga wars
 option.NETHER_STORM=§eBurza Netheru§r
 option.NETHER_STORM.comment=Dodaje wolumetryczny efekt przypominający dym do wymiaru Nether. §c[-]§r Ten efekt może mieć wpływ na wydajność.
 
-option.NETHER_STORM_I=Przezroczystość Burzy Netheru
+option.NETHER_STORM_I=Przezroczystość burzy Netheru
 option.NETHER_STORM_I.comment=Dostosowuje przezroczystość burzy Netheru.
 
 option.NETHER_STORM_LOWER_ALT=Dolny Limit Burzy Netheru
@@ -620,7 +620,7 @@ option.NIGHT_STAR_AMOUNT.comment=Określa ilość gwiazd na nocnym niebie.
 value.NIGHT_STAR_AMOUNT.0=Brak
 value.NIGHT_STAR_AMOUNT.1=Niska
 value.NIGHT_STAR_AMOUNT.2=Średnia
-value.NIGHT_STAR_AMOUNT.3=Bardzo Wysoka
+value.NIGHT_STAR_AMOUNT.3=Wysoka
 value.NIGHT_STAR_AMOUNT.4=Bardzo wysoka
 
 option.RAINBOWS=Tęcze
@@ -697,7 +697,7 @@ value.PIXEL_SCALE.4=8x
 value.PIXEL_SCALE.5=16x
 
 option.BLOOM_ENABLED=§eBlask§r
-option.BLOOM_ENABLED.comment=Umożliwia rozmycie blasku jasnych obiektów i wilgoci.
+option.BLOOM_ENABLED.comment=Włącza rozmytą poświatę wokół jasnych obiektów i efektów wilgoci. §c[-]§r Ten efekt może obniżyć wydajność.
 value.BLOOM_ENABLED.-1=WYŁ.
 value.BLOOM_ENABLED.1=§eWŁ.
 
@@ -814,7 +814,7 @@ option.WB_ANAMORPHIC=Rozmycie Anamorficzne
 option.WB_ANAMORPHIC.comment=Rozmycie rozciąga się w jednym kierunku. §c[-]§r Opcja ta może zmniejszyć jakość efektów rozmycia.
 
 option.WB_DOF_I=Intensowność Ostrości Pola
-option.WB_DOF_FOCUS=Głębia Ostrości Pola
+option.WB_DOF_FOCUS=Odległość ustawienia ostrości
 option.WB_DOF_FOCUS.comment=Określa odległość ogniskowania kamery. Automatycznie: Punkt ostrości zostanie dostosowany zgodnie ze środkiem ekranu. Jasność: Punkt ostrości zostanie określony przez suwak "Jasność" w Ustawieniach Grafiki.
 value.WB_DOF_FOCUS.-1=Jasność §e[*]
 value.WB_DOF_FOCUS.0=Automatyczna
@@ -968,7 +968,7 @@ option.EMISSIVE_REDSTONE_BLOCK=Świecący Blok Redstone
 option.EMISSIVE_LAPIS_BLOCK=Świecący Blok Lazurytu
 
 option.GLOWING_ARMOR_TRIM=Świecące Wykończenia Zbroi §e[*]§r
-option.GLOWING_ARMOR_TRIM.comment=Sprawia, że wykończenia zbroi są świecą się. §e[*]§r Ta funkcja działa tylko na Iris, ponieważ Optifine nie obsługuje wykrywania wykończeń zbroi.
+option.GLOWING_ARMOR_TRIM.comment=Sprawia, że zdobienia zbroi świecą. §e[*]§r Ta funkcja działa tylko z Iris, ponieważ OptiFine nie obsługuje wykrywania zdobień zbroi.
 
 option.NORMAL_MAP_STRENGTH=Siła Mapy Normalnej
 option.NORMAL_MAP_STRENGTH.comment=Dostosowuje siłę wyboistych szczegółów na powierzchniach. §e[*]§r Opcja Wsparcie Tekstur musi być ustawiona na labPBR/seuspbr i musi być używany kompatybilny pakiet zasobów.
@@ -1507,7 +1507,7 @@ option.CLOUD_SHADOW_UNBOUND_SIZE=Rozmiar Cieni Chmur
 option.CLOUD_SHADOW_UNBOUND_SIZE.comment=Zmienia rozmiar cieni chmur.
 
 option.CLOUD_STRETCH=Wysokość Chmur
-option.CLOUD_TRANSPARENCY=Przezroczystość Chmur
+option.CLOUD_TRANSPARENCY=Przezroczystość chmur
 option.CLOUD_TRANSPARENCY.comment=Zmienia przezroczystość chmur.
 option.CLOUD_DIRECTION=Kierunek Chmur
 option.CLOUD_DIRECTION.comment=Zmienia kierunek, w którym poruszają się chmury.
@@ -1576,7 +1576,7 @@ option.CLOUD_UNBOUND_LAYER2_SIZE=Rozmiar warstwy chmury 2
 option.CLOUD_UNBOUND_LAYER2_SIZE.comment=Określa rozmiar chmur drugiej warstwy.
 option.CLOUD_UNBOUND_LAYER2_AMOUNT=Ilość Chmur Drugiej Warstwy
 option.CLOUD_UNBOUND_LAYER2_AMOUNT.comment=Określa ilość chmur drugiej warstwy.
-option.CLOUD_UNBOUND_LAYER2_TRANSPARENCY=Przezroczystość Chmur Drugiej Warstwy
+option.CLOUD_UNBOUND_LAYER2_TRANSPARENCY=Przezroczystość drugiej warstwy chmur
 option.CLOUD_UNBOUND_LAYER2_TRANSPARENCY.comment=Określa przezroczystość drugiej warstwy chmur.
 value.CLOUD_UNBOUND_LAYER2_TRANSPARENCY.0=0.0
 value.CLOUD_UNBOUND_LAYER2_TRANSPARENCY.1=0.05
@@ -1712,7 +1712,7 @@ option.END_BEAM_FLASH_NARROWNESS.comment=Zmienia wąskość strefy, na którą o
 option.END_BEAM_SPEED=Prędkość
 option.END_BEAM_SPEED.comment=Zmienia prędkość zorzy Endu.
 option.END_BEAM_FOG_BLEND=Zanikanie w Teren
-option.END_BEAM_FOG_BLEND.comment=Zmienia stopień zanikania zorzy Endu w teren w dużych odległościach. §e[*]§r Niższe wartości sprawiają, że granice bloków będą widoczne.
+option.END_BEAM_FOG_BLEND.comment=Zmienia stopień mieszania smug światła w Endzie z terenem w dużej odległości. §e[*]§r Niższe wartości uwidaczniają granice chunków.
 
 option.END_STARS=Gwiazdy Endu
 option.END_STARS.comment=Włącz lub wyłąc gwiady w Endzie.
@@ -1835,7 +1835,7 @@ option.RANDOM_BLOCKLIGHT_SIZE=Rozmiar Losowych Kolorów Źródeł Światła
 option.RANDOM_BLOCKLIGHT_SIZE.comment=Zmienia rozmiar obszarów efektu losowych kolorowych źródeł światła.
 
 option.COATED_TEXTURE_RES=Coated Textures Resolution
-option.COATED_TEXTURE_RES.comment=Change the resolution at which the Noise Coated Textures render. §e[*]§r Opcja Wsparcie Tekstur musi być ustawiona na Zintegrowane PBR+, a opcja Tekstury Powlekane (CT) musi być włączona.
+option.COATED_TEXTURE_RES.comment=Zmienia rozdzielczość renderowania szumu powlekanych tekstur. §e[*]§r Opcja „Obsługa pakietów zasobów” musi być ustawiona na Integrated PBR+, a opcja „Tekstury powlekane (CT)” musi być włączona.
 
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Normalne od Źródeł Światła
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Sprawia, że zintegrowane mapy normalne działają z blokami źródeł światła (Domyślnie działają tylko ze światłem słońca/księżyca). §e[*]§r Opcja Wsparcie Tekstur musi być ustawiona na Zintegrowane PBR+, a opcja Generowane Normalne (GN) musi być włączona.
@@ -2207,7 +2207,7 @@ option.FLOWER_AMOUNT=Ilość Kwiatów
 value.FLOWER_AMOUNT.0=WYŁ.
 option.SPRING_GREEN_INTENSITY=Intensywność Wiosny
 option.EMISSIVE_SPRING_FLOWERS=Świecące kwiaty wiosną
-option.EMISSIVE_SPRING_FLOWERS.comment=Opcja wyłączenia emisji ze wiosennych kwiatów w przypadku korzystania z opcji Świecące Kwiaty dostępnej na stronie ustawień materiałów Euphoria.
+option.EMISSIVE_SPRING_FLOWERS.comment=Włącza świecenie wiosennych kwiatów, gdy używana jest opcja „Świecące kwiaty” dostępna w ustawieniach materiałów Euphoria.
 option.DISABLE_SPRING_IN_DRY_BIOMES=Wyłącz w Suchych Biomach
 
 option.SUMMER_STRENGTH=Intensywność Lata
@@ -2367,17 +2367,17 @@ option.HALFTONE_BRIGHTNESS=Jasność Półtonów
 option.HALFTONE_SCALE=Skala Kropek
 option.HALFTONE_ANGLE=Kąt Kropek
 
-option.SPEED_LINES=Liny Prędkości
+option.SPEED_LINES=Linie prędkości
 value.SPEED_LINES.0=WYŁ.
 value.SPEED_LINES.1=WŁ. - Wysoka Prędkość
 value.SPEED_LINES.2=WŁ. - Wysoka Prędkość Podczas Sprintu
 value.SPEED_LINES.3=WŁ.
-option.SPEED_LINES_TRANSPARENCY=Przezroczystość Lin Prędkości
-option.SPEED_LINES_SPEED=Natężenie Lin Prędkości
+option.SPEED_LINES_TRANSPARENCY=Przezroczystość linii prędkości
+option.SPEED_LINES_SPEED=Intensywność
 option.SPEED_LINE_THICKNESS=Grubość Lin Prędkości
 
 option.CAMERA_NOISE_OVERLAY=Szumy Kamery
-value.CAMERA_NOISE_OVERLAY.0=WŁ.
+value.CAMERA_NOISE_OVERLAY.0=WYŁ.
 value.CAMERA_NOISE_OVERLAY.1=Szum 1
 option.CAMERA_NOISE_OVERLAY_INTENSITY=Natężenie Szumu
 
@@ -2395,7 +2395,7 @@ option.TILT_SHIFT2=Tilt Y
 option.TILT_SHIFT2.comment=Efekt Tilt-Shift - Oś Pionowa
 value.TILT_SHIFT2.0=WYŁ.
 
-option.DOF_VIEW_FOCUS_NEW2=Wizualizacja Głebi Ostrości
+option.DOF_VIEW_FOCUS_NEW2=§cPłaszczyzna ostrości DOF i luneta
 option.DOF_VIEW_FOCUS_NEW2.comment=Sprawia, że płaszczyzna ostrości jest widoczna, gdy widoczny jest interfejs użytkownika oraz gracz trzyma lunete.
 
 option.DOF_SHAPE=Kształt
@@ -2479,7 +2479,7 @@ option.VANILLA_ENTITY_SHADOWS.comment=Włącza wbudowane cienie pod mobami, gdy 
 option.FROGLIGHT_SATURATION=Nasycenie Żabich Lamp
 value.FROGLIGHT_SATURATION.1=Domyślne
 value.FROGLIGHT_SATURATION.2=x2
-value.FROGLIGHT_SATURATION.3=x2
+value.FROGLIGHT_SATURATION.3=x3
 
 option.RENKO_CUT=Skrawek EP od Renko
 option.RENKO_CUT.comment=Zdobyte w uczciwej walce w Complisseum
